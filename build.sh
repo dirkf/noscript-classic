@@ -1,6 +1,6 @@
 #!/bin/bash
 # Version number to be replaced in the relevant source files
-VER=5.1.9
+VER=5.1.9.001
 
 # Source directory
 SRC=src
